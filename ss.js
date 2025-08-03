@@ -33,13 +33,5 @@ posters.forEach(poster => {
     alert("You clicked on a movie poster!");
   });
 });
-function searchOnYouTube() {
-  const input = document.querySelector('.search-input').value.trim();
-  if (input) {
-    const query = encodeURIComponent(input + ' trailer');
-    const youtubeURL = `https://www.youtube.com/results?search_query=${query}`;
-    window.open(youtubeURL, '_blank');
-  } else {
-    alert("Please type a movie name to search on YouTube!");
-  }
-}
+
+
